@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "DNS, web sitelerinin isimlerini IP adreslerine çevirir. Böylece tarayıcı siteyi bulabilir.",
+    "ornek": "Google'a girdiğimizde DNS, google.com adresini IP adresine çevirir."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Status Code, sunucunun isteğe verdiği cevap numarasıdır. İşlemin başarılı olup olmadığını gösterir.",
+    "ornek": "200 başarılı olduğunu, 404 ise sayfanın bulunamadığını gösterir."
+  },
+  {
+    "id": 3,
+    "terim": "SSR",
+    "ingilizce": "",
+    "hafta": 6,
+    "tanim": "SSR, sayfanın sunucuda hazırlanmasıdır.",
+    "ornek": "SSR'de sunucu hazır sayfayı gönderir"
+  },
+  {
+    "id": 4,
+    "terim": "CSR",
+    "ingilizce": "",
+    "hafta": 6,
+    "tanim": "CSR ise sayfanın tarayıcıda hazırlanmasıdır.",
+    "ornek": "CSR'de tarayıcı JavaScript ile sayfayı oluşturur."
+  },
+  {
+    "id": 5,
+    "terim": "JSON",
+    "ingilizce": "",
+    "hafta": 7,
+    "tanim": "JSON, verileri düzenli bir şekilde saklamak ve göndermek için kullanılan bir formattır.",
+    "ornek": "{\n  \"ad\": \"Ali\",\n  \"yas\": 20\n}"
+  },
+  {
+    "id": 6,
+    "terim": "Asenkron",
+    "ingilizce": "Async",
+    "hafta": 7,
+    "tanim": "Asenkron, bir işlem devam ederken başka işlemlerin de çalışmasını sağlar.",
+    "ornek": "Veri yüklenirken sayfada başka işlemler yapmak."
+  },
+  {
+    "id": 7,
+    "terim": "API",
+    "ingilizce": "API",
+    "hafta": 7,
+    "tanim": "API, farklı uygulamaların birbiriyle veri alışverişi yapmasını sağlar.",
+    "ornek": "Hava durumu uygulamasının internetten hava bilgisi alması."
+  },
+  {
+    "id": 8,
+    "terim": "Fetch",
+    "ingilizce": "Fetch",
+    "hafta": 7,
+    "tanim": "Fetch, JavaScript'te sunucudan veri almak veya sunucuya veri göndermek için kullanılır. Genellikle API ile iletişim kurmak için kullanılır.",
+    "ornek": "fetch(\"/api/users\")"
+  },
+  {
+    "id": 9,
+    "terim": "Framework",
+    "ingilizce": "Framework",
+    "hafta": 9,
+    "tanim": "Framework, uygulama geliştirirken kullanılan hazır bir yapıdır. Kod yazmayı kolaylaştırır.",
+    "ornek": "Angular ve Vue.js."
+  },
+  {
+    "id": 10,
+    "terim": "Semantic HTML",
+    "ingilizce": "",
+    "hafta": 5,
+    "tanim": "",
+    "ornek": "Sayfanın üst kısmında header, menüde nav, ana içerikte main kullanmak."
+  },
+  {
+    "id": 11,
+    "terim": "Accessibility",
+    "ingilizce": "Erişilebilirlik",
+    "hafta": 5,
+    "tanim": "Accessibility, web sitesinin herkes tarafından kullanılabilmesini sağlamaktır. Engelli kullanıcıların da siteyi rahatça kullanabilmesi önemlidir.",
+    "ornek": "Resimlere alt açıklaması eklemek ve yazı renklerini okunabilir seçmek."
+  },
+  {
+    "id": 12,
+    "terim": "Component",
+    "ingilizce": "",
+    "hafta": 9,
+    "tanim": "Component, framework içinde tekrar kullanılabilen küçük bir arayüz parçasıdır.",
+    "ornek": "Bir buton veya etkinlik kartı oluşturmak."
+  }
+]
