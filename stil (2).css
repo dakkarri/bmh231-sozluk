@@ -1,0 +1,190 @@
+:root {
+  --metin: #1f2933;
+  --arka: #f4f6f9;
+  --kart-arka: #ffffff;
+  --kenar: #d7dee8;
+  --vurgu: #1d4ed8;
+  --etiket-arka: #e8eefc;
+  --soluk: #5b6b82;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  background-color: var(--arka);
+  color: var(--metin);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.site-basligi {
+  padding-bottom: 0.5rem;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.7rem;
+  line-height: 1.25;
+}
+
+.aciklama {
+  margin: 0 0 0.25rem;
+  color: var(--soluk);
+}
+
+.yazar {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Araç çubuğu: Flexbox, sığmayınca alt satıra geçer */
+.arac-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  padding: 1rem;
+  background-color: var(--kart-arka);
+  border: 1px solid var(--kenar);
+  border-radius: 0.75rem;
+}
+
+.arama {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.arama label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.arama input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: inherit;
+  background-color: #ffffff;
+  border: 1px solid var(--kenar);
+  border-radius: 0.5rem;
+}
+
+.hafta-dugmeleri {
+  display: flex;
+  flex: 1 1 260px;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.hafta-dugmesi {
+  padding: 0.4rem 0.8rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--vurgu);
+  background-color: #ffffff;
+  border: 1px solid var(--kenar);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.hafta-dugmesi.secili {
+  color: #ffffff;
+  background-color: var(--vurgu);
+  border-color: var(--vurgu);
+}
+
+.bolum-basligi {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+/* Kart listesi: Grid, geniş ekranda çok sütun, dar ekranda tek sütun */
+.kart-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kart {
+  padding: 1.25rem;
+  background-color: var(--kart-arka);
+  border: 1px solid var(--kenar);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.08);
+  overflow-wrap: break-word;
+}
+
+.kart h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+.ingilizce {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--soluk);
+}
+
+.kart p {
+  margin: 0 0 0.75rem;
+}
+
+/* Hafta etiketi diğer metinden görsel olarak ayrı durur */
+.kart p.etiket {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--vurgu);
+  background-color: var(--etiket-arka);
+  border-radius: 999px;
+}
+
+.kart p.ornek {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #3d4a5c;
+}
+
+.site-altbilgi {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--soluk);
+  text-align: center;
+  border-top: 1px solid var(--kenar);
+}
+
+.site-altbilgi p {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  body {
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+}
