@@ -1,98 +1,210 @@
 [
-  {
-    "id": 1,
-    "terim": "DNS",
-    "ingilizce": "Domain Name System",
-    "hafta": 3,
-    "tanim": "DNS, web sitelerinin isimlerini IP adreslerine çevirir. Böylece tarayıcı siteyi bulabilir.",
-    "ornek": "Google'a girdiğimizde DNS, google.com adresini IP adresine çevirir."
-  },
-  {
-    "id": 2,
-    "terim": "Durum Kodu",
-    "ingilizce": "Status Code",
-    "hafta": 3,
-    "tanim": "Status Code, sunucunun isteğe verdiği cevap numarasıdır. İşlemin başarılı olup olmadığını gösterir.",
-    "ornek": "200 başarılı olduğunu, 404 ise sayfanın bulunamadığını gösterir."
-  },
-  {
-    "id": 3,
-    "terim": "SSR",
-    "ingilizce": "",
-    "hafta": 6,
-    "tanim": "SSR, sayfanın sunucuda hazırlanmasıdır.",
-    "ornek": "SSR'de sunucu hazır sayfayı gönderir"
-  },
-  {
-    "id": 4,
-    "terim": "CSR",
-    "ingilizce": "",
-    "hafta": 6,
-    "tanim": "CSR ise sayfanın tarayıcıda hazırlanmasıdır.",
-    "ornek": "CSR'de tarayıcı JavaScript ile sayfayı oluşturur."
-  },
-  {
-    "id": 5,
-    "terim": "JSON",
-    "ingilizce": "",
-    "hafta": 7,
-    "tanim": "JSON, verileri düzenli bir şekilde saklamak ve göndermek için kullanılan bir formattır.",
-    "ornek": "{\n  \"ad\": \"Ali\",\n  \"yas\": 20\n}"
-  },
-  {
-    "id": 6,
-    "terim": "Asenkron",
-    "ingilizce": "Async",
-    "hafta": 7,
-    "tanim": "Asenkron, bir işlem devam ederken başka işlemlerin de çalışmasını sağlar.",
-    "ornek": "Veri yüklenirken sayfada başka işlemler yapmak."
-  },
-  {
-    "id": 7,
-    "terim": "API",
-    "ingilizce": "API",
-    "hafta": 7,
-    "tanim": "API, farklı uygulamaların birbiriyle veri alışverişi yapmasını sağlar.",
-    "ornek": "Hava durumu uygulamasının internetten hava bilgisi alması."
-  },
-  {
-    "id": 8,
-    "terim": "Fetch",
-    "ingilizce": "Fetch",
-    "hafta": 7,
-    "tanim": "Fetch, JavaScript'te sunucudan veri almak veya sunucuya veri göndermek için kullanılır. Genellikle API ile iletişim kurmak için kullanılır.",
-    "ornek": "fetch(\"/api/users\")"
-  },
-  {
-    "id": 9,
-    "terim": "Framework",
-    "ingilizce": "Framework",
-    "hafta": 9,
-    "tanim": "Framework, uygulama geliştirirken kullanılan hazır bir yapıdır. Kod yazmayı kolaylaştırır.",
-    "ornek": "Angular ve Vue.js."
-  },
-  {
-    "id": 10,
-    "terim": "Semantic HTML",
-    "ingilizce": "",
-    "hafta": 5,
-    "tanim": "",
-    "ornek": "Sayfanın üst kısmında header, menüde nav, ana içerikte main kullanmak."
-  },
-  {
-    "id": 11,
-    "terim": "Accessibility",
-    "ingilizce": "Erişilebilirlik",
-    "hafta": 5,
-    "tanim": "Accessibility, web sitesinin herkes tarafından kullanılabilmesini sağlamaktır. Engelli kullanıcıların da siteyi rahatça kullanabilmesi önemlidir.",
-    "ornek": "Resimlere alt açıklaması eklemek ve yazı renklerini okunabilir seçmek."
-  },
-  {
-    "id": 12,
-    "terim": "Component",
-    "ingilizce": "",
-    "hafta": 9,
-    "tanim": "Component, framework içinde tekrar kullanılabilen küçük bir arayüz parçasıdır.",
-    "ornek": "Bir buton veya etkinlik kartı oluşturmak."
-  }
+ {
+  "id": 1,
+  "terim": "DNS",
+  "ingilizce": "Domain Name System",
+  "hafta": 3,
+  "tanim": "DNS, web sitelerinin isimlerini IP adreslerine çevirir. Böylece tarayıcı siteyi bulabilir.",
+  "ornek": "Google'a girdiğimizde DNS, google.com adresini IP adresine çevirir."
+ },
+ {
+  "id": 2,
+  "terim": "Durum Kodu",
+  "ingilizce": "Status Code",
+  "hafta": 3,
+  "tanim": "Status Code, sunucunun isteğe verdiği cevap numarasıdır. İşlemin başarılı olup olmadığını gösterir.",
+  "ornek": "200 başarılı olduğunu, 404 ise sayfanın bulunamadığını gösterir."
+ },
+ {
+  "id": 3,
+  "terim": "SSR",
+  "ingilizce": "Server-Side Rendering",
+  "hafta": 6,
+  "tanim": "SSR, sayfanın sunucuda hazırlanmasıdır.",
+  "ornek": "SSR'de sunucu hazır sayfayı gönderir."
+ },
+ {
+  "id": 4,
+  "terim": "CSR",
+  "ingilizce": "Client-Side Rendering",
+  "hafta": 6,
+  "tanim": "CSR ise sayfanın tarayıcıda hazırlanmasıdır.",
+  "ornek": "CSR'de tarayıcı JavaScript ile sayfayı oluşturur."
+ },
+ {
+  "id": 5,
+  "terim": "JSON",
+  "ingilizce": "JavaScript Object Notation",
+  "hafta": 7,
+  "tanim": "JSON, verileri düzenli bir şekilde saklamak ve göndermek için kullanılan bir formattır.",
+  "ornek": "{ \"ad\": \"Ali\", \"yas\": 20 }"
+ },
+ {
+  "id": 6,
+  "terim": "Asenkron",
+  "ingilizce": "Async",
+  "hafta": 7,
+  "tanim": "Asenkron, bir işlem devam ederken başka işlemlerin de çalışmasını sağlar.",
+  "ornek": "Veri yüklenirken sayfada başka işlemler yapmak."
+ },
+ {
+  "id": 7,
+  "terim": "API",
+  "ingilizce": "Application Programming Interface",
+  "hafta": 7,
+  "tanim": "API, farklı uygulamaların birbiriyle veri alışverişi yapmasını sağlar.",
+  "ornek": "Hava durumu uygulamasının internetten hava bilgisi alması."
+ },
+ {
+  "id": 8,
+  "terim": "Fetch",
+  "ingilizce": "Fetch",
+  "hafta": 7,
+  "tanim": "Fetch, JavaScript'te sunucudan veri almak veya sunucuya veri göndermek için kullanılır. Genellikle API ile iletişim kurmak için kullanılır.",
+  "ornek": "fetch(\"/api/users\")"
+ },
+ {
+  "id": 9,
+  "terim": "Framework",
+  "ingilizce": "Framework",
+  "hafta": 9,
+  "tanim": "Framework, uygulama geliştirirken kullanılan hazır bir yapıdır. Kod yazmayı kolaylaştırır.",
+  "ornek": "Angular ve Vue.js."
+ },
+ {
+  "id": 10,
+  "terim": "Semantic HTML",
+  "ingilizce": "Semantic HTML",
+  "hafta": 5,
+  "tanim": "Semantic HTML, sayfanın bölümlerini anlatan etiketlerin kullanılmasıdır. Böylece tarayıcı, arama motoru ve ekran okuyucu sayfayı daha iyi anlar.",
+  "ornek": "Sayfanın üst kısmında header, menüde nav, ana içerikte main kullanmak."
+ },
+ {
+  "id": 11,
+  "terim": "Accessibility",
+  "ingilizce": "Erişilebilirlik",
+  "hafta": 5,
+  "tanim": "Accessibility, web sitesinin herkes tarafından kullanılabilmesini sağlamaktır. Engelli kullanıcıların da siteyi rahatça kullanabilmesi önemlidir.",
+  "ornek": "Resimlere alt açıklaması eklemek ve form alanlarına label yazmak."
+ },
+ {
+  "id": 12,
+  "terim": "Component",
+  "ingilizce": "Component",
+  "hafta": 9,
+  "tanim": "Component, framework içinde tekrar kullanılabilen küçük bir arayüz parçasıdır.",
+  "ornek": "Bir ürün kartını component olarak yazıp listede tekrar kullanmak."
+ },
+ {
+  "id": 13,
+  "terim": "HTTP",
+  "ingilizce": "HyperText Transfer Protocol",
+  "hafta": 3,
+  "tanim": "HTTP, tarayıcı ile sunucunun konuştuğu kurallar bütünüdür. Tarayıcı istek gönderir, sunucu cevap verir.",
+  "ornek": "Adres çubuğuna bir site yazınca sunucuya HTTP isteği gider."
+ },
+ {
+  "id": 14,
+  "terim": "Git",
+  "ingilizce": "Git",
+  "hafta": 4,
+  "tanim": "Git, dosyalardaki değişiklikleri kaydeden sürüm kontrol sistemidir. Eski hâle dönmek ve değişiklikleri takip etmek mümkündür.",
+  "ornek": "git commit komutu değişiklikleri kaydeder."
+ },
+ {
+  "id": 15,
+  "terim": "Commit",
+  "ingilizce": "Commit",
+  "hafta": 4,
+  "tanim": "Commit, projedeki değişikliklerin bir mesajla birlikte kaydedilmesidir.",
+  "ornek": "\"Kart yapısı eklendi\" mesajıyla commit atmak."
+ },
+ {
+  "id": 16,
+  "terim": "Flexbox",
+  "ingilizce": "Flexbox",
+  "hafta": 5,
+  "tanim": "Flexbox, elemanları bir satır veya sütun boyunca esnek şekilde dizer. Sığmayan eleman alt satıra geçebilir.",
+  "ornek": "Araç çubuğunda arama kutusu ile hafta düğmelerini yan yana dizmek."
+ },
+ {
+  "id": 17,
+  "terim": "Duyarlı Tasarım",
+  "ingilizce": "Responsive Design",
+  "hafta": 5,
+  "tanim": "Duyarlı tasarım, sayfa düzeninin ekran genişliğine göre değişmesidir. Telefonda tek sütun, bilgisayarda çok sütun görünür.",
+  "ornek": "Kartlar geniş ekranda üç sütun, telefonda tek sütun olur."
+ },
+ {
+  "id": 18,
+  "terim": "CSS Grid",
+  "ingilizce": "CSS Grid",
+  "hafta": 5,
+  "tanim": "CSS Grid, sayfayı satır ve sütunlara bölerek yerleşim yapmayı sağlar.",
+  "ornek": "grid-template-columns ile kart listesini sütunlara ayırmak."
+ },
+ {
+  "id": 19,
+  "terim": "SSG",
+  "ingilizce": "Static Site Generation",
+  "hafta": 10,
+  "tanim": "SSG, sayfaların site yayına alınmadan önce hazır HTML olarak üretilmesidir. Sayfa her istekte yeniden oluşturulmaz.",
+  "ornek": "GitHub Pages'te yayınlanan bu sözlük sayfası hazır HTML olarak durur."
+ },
+ {
+  "id": 20,
+  "terim": "ISR",
+  "ingilizce": "Incremental Static Regeneration",
+  "hafta": 10,
+  "tanim": "ISR, statik sayfaların belirli aralıklarla arka planda yeniden üretilmesidir. Sayfa hızını korurken içerik güncellenir.",
+  "ornek": "Next.js'te bir sayfanın 60 saniyede bir yenilenmesi."
+ },
+ {
+  "id": 21,
+  "terim": "Meta-framework",
+  "ingilizce": "Meta-framework",
+  "hafta": 10,
+  "tanim": "Meta-framework, bir arayüz kütüphanesinin üzerine yönlendirme, veri çekme ve yayınlama gibi özellikler ekleyen yapıdır.",
+  "ornek": "Next.js (React üzerine) ve Nuxt (Vue üzerine)."
+ },
+ {
+  "id": 22,
+  "terim": "Node.js",
+  "ingilizce": "Node.js",
+  "hafta": 11,
+  "tanim": "Node.js, JavaScript kodunu tarayıcı dışında, sunucuda çalıştıran ortamdır.",
+  "ornek": "Ödev 2'de sayfayı Node.js ile 3000 portunda çalıştırdık."
+ },
+ {
+  "id": 23,
+  "terim": "REST API",
+  "ingilizce": "Representational State Transfer",
+  "hafta": 11,
+  "tanim": "REST API, sunucudaki kaynaklara adres ve HTTP metotlarıyla erişmeyi sağlayan arayüzdür.",
+  "ornek": "GET /api/kavramlar bütün kavramları JSON olarak döndürür."
+ },
+ {
+  "id": 24,
+  "terim": "ORM",
+  "ingilizce": "Object-Relational Mapping",
+  "hafta": 11,
+  "tanim": "ORM, veritabanı tabloları ile koddaki nesneler arasında dönüşüm yapan katmandır. SQL yazmadan veri işlenebilir.",
+  "ornek": "Entity Framework ile C# nesnelerini tablolara kaydetmek."
+ },
+ {
+  "id": 25,
+  "terim": "Promise",
+  "ingilizce": "Promise",
+  "hafta": 7,
+  "tanim": "Promise, ileride bitecek bir işlemin sonucunu temsil eden nesnedir. Sonuç gelince then veya await ile alınır.",
+  "ornek": "fetch çağrısı bir Promise döndürür."
+ },
+ {
+  "id": 26,
+  "terim": "SPA",
+  "ingilizce": "Single Page Application",
+  "hafta": 9,
+  "tanim": "SPA, tek HTML sayfası yükleyip içeriği JavaScript ile değiştiren uygulamadır. Sayfa yenilenmez.",
+  "ornek": "Menüye tıklayınca yalnızca içerik alanı değişir."
+ }
 ]
