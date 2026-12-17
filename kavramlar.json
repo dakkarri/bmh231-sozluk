@@ -20,7 +20,7 @@
   "terim": "SSR",
   "ingilizce": "Server-Side Rendering",
   "hafta": 6,
-  "tanim": "SSR, sayfanın sunucuda hazırlanmasıdır.",
+"turk": "SSR'de web sayfası sunucu tarafında hazırlanır ve tamamlanmış HTML olarak kullanıcıya gönderilir.",
   "ornek": "SSR'de sunucu hazır sayfayı gönderir."
  },
  {
